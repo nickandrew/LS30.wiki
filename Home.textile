@@ -27,8 +27,7 @@ job).
 </p>
 
 <p>
-For more information, see
-<a href="http://www.nick-andrew.net/">www.nick-andrew.net</a>.
+For more information, see <a href="http://www.nick-andrew.net/">www.nick-andrew.net</a>.
 </p>
 
 [[Protocol overview]]
