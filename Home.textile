@@ -26,4 +26,9 @@ others in the community can benefit from this effort (and help me finish the
 job).
 </p>
 
+<p>
+For more information, see
+<a href="http://www.nick-andrew.net/">www.nick-andrew.net</a>.
+</p>
+
 [[Protocol overview]]
