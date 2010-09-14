@@ -1,1 +1,27 @@
-Welcome to the LS30 wiki!
+<p>
+The LS-30 is an alarm system designed for self-installation in a home
+or business. It communicates wirelessly with its devices, which include:
+</p>
+
+<ul>
+<li>PIR (Passive Infra-Red) burglar sensors</li>
+<li>Remote control key fobs</li>
+<li>Solar powered outdoors siren</li>
+<li>Magnetic reed switch door sensors</li>
+<li>Smoke detectors</li>
+<li>And more.</li>
+</ul>
+
+<p>
+It is very configurable, and according to the vendor has "more features than
+any other system available". Except perhaps for very expensive commercial
+systems. What appealed to me though, was the ethernet interface - I can plug
+it into my network and (hopefully) configure it remotely.
+</p>
+
+<p>
+I have begun to reverse-engineer the LS-30 communications protocol. Furthermore,
+I have released my code under the GNU General Public License (Version 3) so
+others in the community can benefit from this effort (and help me finish the
+job).
+</p>
