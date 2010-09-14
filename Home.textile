@@ -1,5 +1,7 @@
+<h1>Open Source Burglar Alarm Software</h1>
+
 <p>
-The LS-30 is an alarm system designed for self-installation in a home or business. It communicates wirelessly with its devices, which include:
+The LS30 project is open source software to control an LS-30 Burglar Alarm system. The LS-30 is a hardware designed for self-installation in a home or business. It communicates wirelessly with its devices, which include:
 </p>
 
 <ul>
