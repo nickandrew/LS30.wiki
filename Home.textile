@@ -26,4 +26,4 @@ others in the community can benefit from this effort (and help me finish the
 job).
 </p>
 
-[[Protocol]] overview
+[[Protocol overview]]
