@@ -1,0 +1,1 @@
+Welcome to the LS30 wiki!
