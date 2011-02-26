@@ -26,3 +26,4 @@ For more information, see <a href="http://www.nick-andrew.net/">www.nick-andrew.
 </p>
 
 [[Protocol overview]]
+[[Command list]]
