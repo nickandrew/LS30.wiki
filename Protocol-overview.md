@@ -16,15 +16,21 @@ There are 3 main message types sent by the LS-30:
 
 1. ContactID lines look like this:
 
-pre.    (1688181602005009)\r\n
+```
+(1688181602005009)\r\n
+```
 
 2. MINPIC and XINPIC (device messages) look like this:
 
-pre.    \nMINPIC=0a585012345600105b6673\r\n
+```
+\nMINPIC=0a585012345600105b6673\r\n
+```
 
 3. Responses to commands look like this:
 
-pre.    \n!h183502&\r
+```
+\n!h183502&\r
+```
 
 ## Commands and Responses
 
@@ -32,14 +38,16 @@ Commands and responses always begin with '!' and end with '&'.
 
 The general format of commands is:
 
-pre.    '!'
+```
+    '!'
     1-or-2-character command key
     optional operation code '?' or 's' or 'k'
     optional arguments
     optional password
     '&'
+```
 
-The list of commands can be seen in lib/LS30Command.pm
+The list of commands can be seen in `lib/LS30Command.pm`
 
 Meaning of operation codes: '?' means query a setting, 's' means change a setting, 'k' means erase (klear) a setting. A small number of commands imply query or set, and so do not use the operation code, e.g. 'ev' which reads the Event Log. 'hq' queries the Operation Schedule, while 'hr' sets it, so neither uses '?' or 's'. The 'k' is used only rarely.
 
