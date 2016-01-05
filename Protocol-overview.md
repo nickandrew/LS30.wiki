@@ -1,3 +1,5 @@
+# LS-30 Protocol overview
+
 The LS-30 uses a serial port to communicate with external devices. The serial port appears to run at 9600 BPS.
 
 The Ethernet Adaptor uses the venerable(?) BF-450 from http://www.chiyu-t.com.tw/ which is an "RS232/RS485/RS422 to TCP/IP Converter Module". The BF-450 is a quite capable device supporting both TCP and UDP, DHCP, PPPoE, DDNS and more. Configuration is via an onboard webserver.
@@ -7,6 +9,8 @@ The Ethernet Adaptor listens by default to port 1681 and supports 2 concurrent c
 The data is plain ASCII, with lines terminated by CR, LF or CRLF. I should point out that the LS-30 can interrupt its own messages and so lines received over TCP can be truncated or combined in random ways. It's important to check for valid data before trying to process one of these corrupted lines.
 
 Most lines are terminated with CRLF. However some lines begin with LF. In general it is necessary to accept any kind of line termination (and in the proxy daemon, always send CRLF).
+
+## Message types
 
 There are 3 main message types sent by the LS-30:
 
@@ -21,6 +25,8 @@ pre.    \nMINPIC=0a585012345600105b6673\r\n
 3. Responses to commands look like this:
 
 pre.    \n!h183502&\r
+
+## Commands and Responses
 
 Commands and responses always begin with '!' and end with '&'.
 
@@ -44,5 +50,7 @@ An optional password can be 1-8 characters long. The LS-30 default configuration
 Most query commands do not take optional arguments. Exceptions are 'Partial Arm' (n8) which takes a 2-character group number in the range 91-99.
 
 Responses are very similar to commands. Often a response will use the same 1-2 character key. Responses omit the '?' and 's' operation codes but often contain the same arguments as the command. Sometimes responses contain fewer arguments, e.g. Device Count (b3) has 1 query argument which is the type of device being queried, but the response contains only the count of devices and not the device type. Also response arguments which are hexadecimal usually use regular encoding, i.e. [0-9a-f].
+
+## Tracking LS-30 state
 
 A passive monitoring daemon can learn quite a lot about LS-30 configuration changes by merely interpreting the responses it sends (duplicated via the proxy daemon), but full information always requires actively querying the device.
